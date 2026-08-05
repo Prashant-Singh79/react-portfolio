@@ -1,128 +1,154 @@
-import {
-  FaHtml5,
-  FaCss3,
-  FaReact,
-  FaSass,
-  FaFigma,
-  FaPhoneAlt,
-  FaUser,
-  FaMapMarkerAlt,
-  FaPaperPlane,
-  FaDribbble,
-  FaInstagram,
-  FaLinkedin,
-} from "react-icons/fa";
-import { DiJavascript } from "react-icons/di";
+import mtnCaseStudy from "./assets/mtn-case-study.png";
+import movieApp from "./assets/work1.png";
 
-import { BsMedium } from "react-icons/bs";
-import work1 from "./assets/work1.png";
-import work2 from "./assets/work2.png";
-import work3 from "./assets/work3.png";
-import work4 from "./assets/work4.png";
+// This is the only file you need to edit when your experience, projects, or links change.
+export const portfolioData = {
+  person: {
+    name: "Prashant Singh",
+    role: "Senior Software Developer",
+    email: "prashantsingh7978@gmail.com",
+    resumeUrl: "/Prashant-Singh-Resume.pdf",
+    linkedinUrl: "https://www.linkedin.com/in/prashantsingh7978/",
+  },
 
-export const navLinks = ["home", "about", "skills", "portfolio", "contact"];
+  navigation: [
+    { label: "Work", href: "#work" },
+    { label: "Experience", href: "#experience" },
+    { label: "Expertise", href: "#expertise" },
+    { label: "About", href: "#about" },
+    { label: "Contact", href: "#contact" },
+  ],
 
-export const socialIcons = [
-  <FaDribbble />,
-  <FaInstagram />,
-  <FaLinkedin />,
-  <BsMedium />,
-];
+  hero: {
+    eyebrow: "Senior frontend engineering · Enterprise products · Telecom CRM",
+    title: "Building complex products into clear digital experiences.",
+    summary:
+      "I engineer scalable React applications for enterprise products, with current work focused on CRM journeys for the telecom domain—from dynamic workflows and API integrations to production stability and release delivery.",
+  },
 
-export const bios = [
-  {
-    id: 1,
-    icon: <FaUser />,
-    key: "Name",
-    value: "Prashant Singh",
-  },
-  {
-    id: 2,
-    icon: <FaPhoneAlt />,
-    key: "Phone",
-    value: "+917974134983",
-  },
-  {
-    id: 3,
-    icon: <FaPaperPlane />,
-    key: "Email",
-    value: "prashantsingh7978@gmail.com",
-  },
-];
+  principles: [
+    "Enterprise-scale frontend",
+    "Reusable product systems",
+    "Production ownership",
+  ],
 
-export const icons = [
-  <FaHtml5 />,
-  <FaCss3 />,
-  <DiJavascript />,
-  <FaReact />,
-  <FaSass />,
-  <FaFigma />,
-];
+  projects: [
+    {
+      id: "mtn-telecom-crm",
+      name: "MTN Telecom CRM Platform",
+      type: "Featured · Enterprise telecom",
+      context: "Tecnotree Flex · Jan 2024 — Present",
+      description:
+        "A large-scale CRM and DCLM platform supporting customer management, subscription handling, order processing, and service configuration across telecom journeys.",
+      contribution:
+        "I build reusable React components, dynamic Formik workflows, validation-driven screens, and API-led customer journeys while supporting production releases and issue resolution.",
+      impact:
+        "Reusable modules and stronger validation flows reduced recurring frontend issues by approximately 30%.",
+      technologies: ["React", "TypeScript", "Redux Toolkit", "Formik", "REST APIs"],
+      image: mtnCaseStudy,
+      imageAlt: "MTN telecom portal presented inside a dark browser-frame case study cover",
+      note: "Client work · Public product link unavailable",
+      featured: true,
+    },
+    {
+      id: "blueverse",
+      name: "Blueverse",
+      type: "Client product",
+      context: "Nickelfox Technologies",
+      description:
+        "Frontend product work delivered with designers, backend engineers, QA, and product stakeholders in an Agile environment.",
+      contribution:
+        "Contributed reusable UI components, responsive implementation, REST API integration, debugging, code review, and production-ready feature delivery.",
+      technologies: ["React", "JavaScript", "REST APIs", "Responsive UI"],
+      note: "Private client work",
+      visualTone: "blue",
+      monogram: "BV",
+    },
+    {
+      id: "hiring-portal",
+      name: "Hiring Portal",
+      type: "Business platform",
+      context: "Nickelfox Technologies",
+      description:
+        "A workflow-oriented hiring product designed to organize recruitment-related interactions through clear, maintainable interfaces.",
+      contribution:
+        "Worked on frontend flows, shared UI patterns, responsive behavior, API integration, and cross-functional feature delivery.",
+      technologies: ["React", "JavaScript", "Forms", "API integration"],
+      note: "Private client work",
+      visualTone: "violet",
+      monogram: "HP",
+    },
+    {
+      id: "movie-discovery",
+      name: "Movie Discovery App",
+      type: "Early work · Internship project",
+      context: "The project that started my frontend journey",
+      description:
+        "An early responsive discovery interface for browsing entertainment content. It remains here as a marker of where the journey began—not as the headline work.",
+      contribution:
+        "Built the interface, responsive behavior, and content-driven browsing experience during my internship stage.",
+      technologies: ["React", "JavaScript", "Responsive UI"],
+      image: movieApp,
+      imageAlt: "Movie discovery application interface",
+      liveUrl: "https://timely-fenglisu-4eee6d.netlify.app/",
+    },
+  ],
 
-export const experiences = [
-  {
-    id: 1,
-    year: "Jan 2022",
-    position: "Jr. Software Engineer",
-    company: "Nickelfox Technology (Currently Working)",
-  },
-];
-export const finishes = [
-  {
-    id: 1,
-    number: "1+ ",
-    itemName: "Years Of Experience",
-  },
-  {
-    id: 2,
-    number: "2 ",
-    itemName: "Project Done",
-  },
-];
-export const workImages = [
-  {
-    id: 1,
-    img: work1,
-    name: "Movie App",
-    link: "https://timely-fenglisu-4eee6d.netlify.app/",
-  },
-  {
-    id: 2,
-    img: work2,
-    name: "School Website",
-    category: "",
-    link: "https://www.santnigamanand.com/",
-  },
-  {
-    id: 3,
-    img: work3,
-    name: "Basic Calculator",
-    link: "https://helpful-shortbread-bb41f4.netlify.app/",
-  },
-  {
-    id: 3,
-    img: work4,
-    name: "Personal Portfolio",
-    link: "  https://dazzling-toffee-fbb259.netlify.app/",
-  }
-];
+  experience: [
+    {
+      id: "tecnotree-flex",
+      period: "Jan 2024 — Present",
+      role: "Senior Software Developer",
+      company: "Tecnotree Flex · Bengaluru, India",
+      summary:
+        "Engineering enterprise telecom CRM experiences and supporting features through implementation, review, release, and production.",
+      highlights: [
+        "Build scalable React components, reusable form modules, and API-driven UI flows.",
+        "Work across customer management, subscriptions, orders, and service configuration journeys.",
+        "Resolve production issues, participate in code reviews, and support release deployments.",
+      ],
+    },
+    {
+      id: "nickelfox",
+      period: "Jan 2022 — Jan 2024",
+      role: "Software Developer",
+      company: "Nickelfox Technologies · Noida, India",
+      summary:
+        "Delivered client-facing frontend features across Blueverse and a hiring platform in a collaborative Agile team.",
+      highlights: [
+        "Created reusable UI components and integrated REST APIs across product workflows.",
+        "Partnered with designers and backend engineers to deliver responsive, production-ready features.",
+        "Participated in code review, release management, deployments, and production support.",
+      ],
+    },
+  ],
 
-export const workNavs = ["All", "Web", "App", "Design"];
+  expertise: [
+    {
+      title: "Frontend architecture",
+      description:
+        "Scalable component systems and predictable application state for complex enterprise workflows.",
+      skills: ["React", "TypeScript", "JavaScript", "Redux Toolkit"],
+    },
+    {
+      title: "Product interfaces",
+      description:
+        "Dynamic forms, validation-heavy journeys, and responsive experiences that make complex tasks understandable.",
+      skills: ["Formik", "Material UI", "Tailwind CSS", "Responsive design"],
+    },
+    {
+      title: "Production delivery",
+      description:
+        "API integration, debugging, performance work, releases, and cross-functional ownership beyond the component layer.",
+      skills: ["REST APIs", "Git / GitLab", "Docker", "Jira", "Agile delivery"],
+    },
+  ],
 
-export const contacts = [
-  {
-    id: 1,
-    icon: <FaMapMarkerAlt />,
-    infoText: "16 Road, TharKayTa , Yangon",
+  about: {
+    heading: "I work where product complexity meets interface clarity.",
+    paragraphs: [
+      "I’m a senior frontend-focused software developer building enterprise web applications with React, TypeScript, Redux Toolkit, and REST APIs. My current focus is telecom CRM, where workflows need to remain reliable across complex customer and service journeys.",
+      "I care about more than shipping a screen. I think about reusable architecture, validation, production behavior, release confidence, and how effectively a team can extend the product after a feature is delivered.",
+    ],
   },
-  {
-    id: 2,
-    icon: <FaPaperPlane />,
-    infoText: "abee02@gmail.com",
-  },
-  {
-    id: 3,
-    icon: <FaPhoneAlt />,
-    infoText: "+959-883-271-929",
-  },
-];
+};
