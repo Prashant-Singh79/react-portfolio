@@ -2,7 +2,7 @@
 
 My personal site: a scroll story about how I work as a Lead Frontend Engineer.
 
-**Live:** https://dazzling-toffee-fbb259.netlify.app/
+**Live:** https://wakeupinsane.netlify.app/
 
 ## What's inside
 
